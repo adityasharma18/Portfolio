@@ -19,7 +19,7 @@ export default function AboutTwo() {
         <div className="row">
           <div className="col-12">
             <div className="mt-page-title-wrap mb-40">
-              <h2 className="page-title">About Me</h2>
+              <h1 className="page-title">About Me</h1>
             </div>
           </div>
         </div>

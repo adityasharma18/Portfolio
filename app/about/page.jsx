@@ -4,7 +4,7 @@ import HeaderTwo from "@/components/homes/headers/HeaderTwo";
 // import PersonalInfoTwo from "@/components/homes/personalInfo/PersonalInfoTwo";
 
 export const metadata = {
-  title: "About || Aditya Sharma",
+  title: "About || Aditya Sharma - AI/ML Engineer",
   description:
     "AI/ML Engineer with industry experience in computer vision for defence drone systems | YOLO, OpenCV, FastAPI, PostgreSQL.",
 };

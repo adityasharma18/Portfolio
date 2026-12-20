@@ -10,7 +10,7 @@ export default function FeaturedProjects() {
           Featured Projects
         </SectionTitle>
         <Link href="/resume" className="pf-text-link">
-          Full resume <i className="fa-regular fa-arrow-right"></i>
+          Full resume <i className="fa-light fa-arrow-right"></i>
         </Link>
       </div>
       <div className="row g-4">
@@ -26,7 +26,7 @@ export default function FeaturedProjects() {
                 </a>
                 {project.demo && (
                   <a href={project.demo} target="_blank" rel="noopener noreferrer">
-                    <i className="fa-regular fa-arrow-up-right-from-square"></i> Live Demo
+                    <i className="fa-light fa-arrow-up-right-from-square"></i> Live Demo
                   </a>
                 )}
               </div>

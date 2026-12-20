@@ -45,12 +45,12 @@ export default function HomeHero() {
               <div className="pf-hero-actions">
                 <a className="btn-2 circle" href={profileInfo.resumeHref} download>
                   <span className="icon">
-                    <i className="fa-regular fa-download"></i>
+                    <i className="fa-light fa-download"></i>
                   </span>
                   Download Resume
                 </a>
                 <Link className="pf-btn-outline" href="/contact">
-                  <i className="fa-regular fa-paper-plane"></i> Contact Me
+                  <i className="fa-light fa-paper-plane"></i> Contact Me
                 </Link>
               </div>
 

@@ -38,7 +38,7 @@ export default function ResumeTwo() {
             <div className="row">
               <div className="col-12">
                 <div className="mt-page-title-wrap mb-40">
-                  <h2 className="page-title">Resume</h2>
+                  <h1 className="page-title">Resume</h1>
                 </div>
               </div>
             </div>
@@ -91,7 +91,7 @@ export default function ResumeTwo() {
                       </a>
                       {elm.demo && (
                         <a href={elm.demo} target="_blank" rel="noopener noreferrer">
-                          <i className="fa-regular fa-arrow-up-right-from-square"></i> Live Demo
+                          <i className="fa-light fa-arrow-up-right-from-square"></i> Live Demo
                         </a>
                       )}
                     </div>

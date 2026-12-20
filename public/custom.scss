@@ -425,6 +425,113 @@ body .mt-card-item {
   }
 }
 
+// Page titles are <h1> (for search engines) but keep the old <h2> size
+body h1.page-title {
+  font-size: 40px;
+  font-weight: 700;
+  @media (max-width: 767px) {
+    font-size: 32px;
+  }
+}
+
+// ---------- Contact page ----------
+.pf-contact-link {
+  display: block;
+  color: inherit;
+  .mt-contact-item {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+  &:hover .mt-contact-item {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+  }
+}
+body .pf-contact-area {
+  background: var(--light-white);
+  border-radius: 20px;
+  padding: 40px 44px;
+  @media (max-width: 767px) {
+    padding: 28px 20px;
+  }
+}
+.pf-contact-eyebrow {
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--theme-primary);
+  margin-bottom: 8px;
+}
+body .pf-contact-heading {
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 1.3;
+  text-transform: none;
+  margin-bottom: 8px;
+  @media (max-width: 767px) {
+    font-size: 22px;
+  }
+}
+.pf-contact-sub {
+  color: var(--body-text);
+  margin-bottom: 28px;
+}
+.pf-form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  @media (max-width: 575px) {
+    grid-template-columns: 1fr;
+  }
+}
+.pf-field {
+  margin-bottom: 18px;
+  label {
+    display: block;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--body-heading);
+    margin-bottom: 8px;
+    span {
+      color: #e93b81;
+    }
+  }
+  input,
+  textarea {
+    width: 100%;
+    padding: 13px 16px;
+    font-size: 15px;
+    color: var(--heading-black);
+    background: #fff;
+    border: 1.5px solid #dbe4ee;
+    border-radius: 12px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    &::placeholder {
+      color: #94a3b8;
+    }
+    &:focus {
+      border-color: #54a2dc;
+      box-shadow: 0 0 0 4px rgba(84, 162, 220, 0.18);
+    }
+  }
+  textarea {
+    resize: vertical;
+    min-height: 140px;
+  }
+}
+body .pf-form-submit {
+  font-size: 16px;
+  padding: 12px 32px;
+  margin-top: 6px;
+  cursor: pointer;
+  &:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none;
+  }
+}
+
 // ---------- Dark theme ----------
 .dark-theme {
   .pf-eyebrow {
@@ -457,5 +564,24 @@ body .mt-card-item {
   }
   .pf-service-title {
     color: #fff;
+  }
+  .pf-contact-area {
+    background: #1c1c1c;
+  }
+  .pf-contact-eyebrow {
+    color: #8cc4f0;
+  }
+  .pf-contact-heading,
+  .pf-field label {
+    color: #fff;
+  }
+  .pf-field input,
+  .pf-field textarea {
+    background: #111;
+    border-color: #333;
+    color: #fff;
+    &:focus {
+      border-color: #8cc4f0;
+    }
   }
 }

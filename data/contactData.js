@@ -3,7 +3,7 @@ export const contactData = [
     id: 1,
     color: "#E93B81",
     fontSize: "22px",
-    iconClass: "fa-regular fa-mobile",
+    iconClass: "fa-light fa-mobile",
     text: {
       label: "Mobile",
       value: "+91 9559267035",
@@ -13,7 +13,7 @@ export const contactData = [
     id: 2,
     color: "#6AB5B9",
     fontSize: "22px",
-    iconClass: "fa-regular fa-envelope-open-text",
+    iconClass: "fa-light fa-envelope-open-text",
     text: {
       label: "Email",
       value: "aditya.18@outlook.in",
@@ -23,7 +23,7 @@ export const contactData = [
     id: 3,
     color: "#FD7590",
     fontSize: "22px",
-    iconClass: "fa-regular fa-location-dot",
+    iconClass: "fa-light fa-location-dot",
     text: {
       label: "Location",
       value: "Delhi NCR, India",

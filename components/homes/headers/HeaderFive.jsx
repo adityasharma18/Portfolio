@@ -122,12 +122,12 @@ export default function HeaderTwo() {
                     {darkMode ? (
                       <i className="sunicon fa-light fa-sun-bright"></i>
                     ) : (
-                      <i className="moonicon fa-solid fa-moon"></i>
+                      <i className="moonicon fa-light fa-moon"></i>
                     )}
                   </div>
                   <div className="menu-btn-wrap d-lg-none">
                     <div
-                      className={`menu-btn menu-btn-2 toggle_menu$ {menuOpen && "active"} `}
+                      className={`menu-btn menu-btn-2 toggle_menu ${menuOpen ? "active" : ""}`}
                       onClick={() => setMenuOpen((pre) => !pre)}
                     >
                       <span></span>
@@ -142,7 +142,7 @@ export default function HeaderTwo() {
         </div>
 
         <div className="mobile-menu-wrap">
-          <div className={`mobile-menu mobile_menu_2 ${menuOpen && "active"} `}>
+          <div className={`mobile-menu mobile_menu_2 ${menuOpen ? "active" : ""}`}>
             <Menu setMenuOpen={setMenuOpen} data={menuItemsTwo} />
           </div>
         </div>

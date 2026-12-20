@@ -15,7 +15,7 @@ export const socialMediaData = [
   },
   {
     id: 3,
-    className: "fa-regular fa-envelope",
+    className: "fa-light fa-envelope",
     href: "mailto:aditya.18@outlook.in",
     color: "#E93B81",
     label: "Email",
