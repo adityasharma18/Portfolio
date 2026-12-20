@@ -12,7 +12,7 @@ export const contactItems = [
     iconSrc: "/assets/img/icon/email-icon.png",
     title: "Email",
     content: ["aditya.18@outlook.in"],
-    copy: "aditya.18@outlook.in",
+    href: "mailto:aditya.18@outlook.in",
     bgColor: "bg-catkrill",
   },
   {
