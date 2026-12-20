@@ -124,3 +124,338 @@ body {
 .cursor-pointer {
   cursor: pointer;
 }
+
+/* =========================================================
+   Portfolio refresh (pf-*)
+   ========================================================= */
+$pf-gradient: linear-gradient(135deg, #54a2dc 0%, #094195 100%);
+
+// Don't force Title Case on emails, names and card titles.
+// (Prefixed with `body` because this file is emitted before main.css.)
+body .mt-personal-info-contact-item .text p,
+body .mt-card-item .card-title,
+body .pf-service-title,
+body .pf-hero-role {
+  text-transform: none;
+}
+
+// Section titles with an icon badge
+.pf-section-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.pf-section-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: $pf-gradient;
+  color: #fff;
+  font-size: 18px;
+  flex-shrink: 0;
+  box-shadow: 0 6px 16px rgba(9, 65, 149, 0.25);
+}
+
+// Cards: gentle lift on hover
+body .mt-card-item {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+  }
+}
+
+// ---------- Home hero ----------
+.pf-hero-photo {
+  max-width: 400px;
+  margin: 0 auto;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 24px 48px rgba(9, 65, 149, 0.25);
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  @media (max-width: 991px) {
+    max-width: 300px;
+    margin-bottom: 36px;
+  }
+}
+.pf-hero-content {
+  padding-left: 20px;
+  @media (max-width: 991px) {
+    padding-left: 0;
+    text-align: center;
+  }
+}
+.pf-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--theme-primary);
+  background: var(--catkrill);
+  padding: 6px 14px;
+  border-radius: 30px;
+  margin-bottom: 16px;
+}
+.pf-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #22c55e;
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.2);
+}
+.pf-hero-name {
+  font-family: "Roboto Slab", serif;
+  font-size: 52px;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: 10px;
+  background: $pf-gradient;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  @media (max-width: 767px) {
+    font-size: 38px;
+  }
+}
+.pf-hero-role {
+  font-size: 20px;
+  font-weight: 500;
+  color: var(--body-heading);
+  margin-bottom: 16px;
+}
+.pf-hero-text {
+  font-size: 16px;
+  line-height: 1.75;
+  color: var(--body-text);
+  margin-bottom: 28px;
+  max-width: 620px;
+  @media (max-width: 991px) {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+.pf-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 30px;
+  @media (max-width: 991px) {
+    justify-content: center;
+  }
+}
+.pf-stat {
+  min-width: 140px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  background: var(--light-white);
+  border: 1px solid rgba(9, 65, 149, 0.08);
+  @media (max-width: 575px) {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 12px 8px;
+    .pf-stat-value {
+      font-size: 20px;
+    }
+    .pf-stat-label {
+      font-size: 11px;
+    }
+  }
+}
+.pf-stat-value {
+  display: block;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--theme-primary);
+}
+.pf-stat-label {
+  display: block;
+  font-size: 13px;
+  color: var(--body-text);
+}
+.pf-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 26px;
+  @media (max-width: 991px) {
+    justify-content: center;
+  }
+  .btn-2 {
+    font-size: 16px;
+  }
+}
+.pf-btn-outline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 12px 28px;
+  border-radius: 30px;
+  border: 1.5px solid var(--theme-primary);
+  color: var(--theme-primary);
+  transition: all 0.25s ease;
+  &:hover {
+    background: var(--theme-primary);
+    color: #fff;
+    transform: translateY(-2px);
+  }
+}
+.pf-socials {
+  display: flex;
+  gap: 12px;
+  padding: 0;
+  margin: 0;
+  @media (max-width: 991px) {
+    justify-content: center;
+  }
+  li {
+    list-style: none;
+  }
+  a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    font-size: 19px;
+    background: var(--light-white);
+    transition: all 0.25s ease;
+    &:hover {
+      background: var(--theme-primary);
+      color: #fff !important;
+      transform: translateY(-3px);
+    }
+  }
+}
+
+// ---------- What I Do ----------
+.pf-service-card {
+  height: 100%;
+  padding: 26px 22px;
+  border-radius: 18px;
+  background: var(--light-white);
+  border: 1px solid rgba(9, 65, 149, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 16px 32px rgba(9, 65, 149, 0.12);
+    .pf-service-icon {
+      transform: rotate(-6deg) scale(1.05);
+    }
+  }
+}
+.pf-service-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: $pf-gradient;
+  color: #fff;
+  font-size: 22px;
+  margin-bottom: 18px;
+  transition: transform 0.25s ease;
+}
+.pf-service-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.pf-service-text {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--body-text);
+  margin-bottom: 0;
+}
+
+// ---------- Featured projects ----------
+.pf-featured-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+.pf-text-link {
+  font-weight: 500;
+  color: var(--theme-primary);
+  i {
+    margin-left: 4px;
+    transition: transform 0.25s ease;
+  }
+  &:hover i {
+    transform: translateX(4px);
+  }
+}
+.pf-project-card {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.pf-project-text {
+  font-size: 15px;
+  line-height: 1.65;
+  margin: 10px 0 16px;
+  flex-grow: 1;
+}
+.pf-project-links {
+  display: flex;
+  gap: 18px;
+  a {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--theme-primary);
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+// ---------- Dark theme ----------
+.dark-theme {
+  .pf-eyebrow {
+    background: #1c2a3a;
+    color: #8cc4f0;
+  }
+  .pf-hero-name {
+    background: linear-gradient(135deg, #8cc4f0 0%, #54a2dc 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+  }
+  .pf-stat,
+  .pf-service-card,
+  .pf-socials a {
+    background: #1c1c1c;
+    border-color: #2a2a2a;
+  }
+  .pf-stat-value,
+  .pf-text-link,
+  .pf-project-links a,
+  .pf-btn-outline {
+    color: #8cc4f0;
+  }
+  .pf-btn-outline {
+    border-color: #8cc4f0;
+    &:hover {
+      background: #8cc4f0;
+      color: #111;
+    }
+  }
+  .pf-service-title {
+    color: #fff;
+  }
+}

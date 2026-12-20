@@ -4,6 +4,7 @@ import { contactData } from "@/data/contactData";
 import { bioData } from "@/data/bioData";
 import { profileInfo } from "@/data/profileInfo";
 import Image from "next/image";
+import WhatIDo from "../services/WhatIDo";
 import React, { useEffect, useState } from "react";
 
 export default function AboutTwo() {
@@ -73,11 +74,7 @@ export default function AboutTwo() {
         </div>
       </div>
 
-      {/* ===== Temporarily removed What I Do section =====
-      <div className="what-i-do-2 mb-50">
-        ...
-      </div>
-      */}
+      <WhatIDo />
 
       {/* ===== Temporarily removed Clients section =====
       <div className="client-2-wrap bg-light-white-2 pt-40 pb-65">

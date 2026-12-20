@@ -33,10 +33,10 @@ export const contactData = [
     id: 4,
     color: "#C17CEB",
     fontSize: "22px",
-    iconClass: "fa-light fa-calendar-days",
+    iconClass: "fa-light fa-briefcase",
     text: {
-      label: "Birthday",
-      value: "July 09, 2002", // <-- Apni date of birth
+      label: "Current Role",
+      value: "AI/ML Engineer @ Prakhar Software",
     },
   },
 ];

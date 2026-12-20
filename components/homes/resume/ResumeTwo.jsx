@@ -1,8 +1,8 @@
 import { education } from "@/data/education";
 import { experiences, Projects } from "@/data/projects";
 import { technicalSkills } from "@/data/skills";
-import Image from "next/image";
 import React from "react";
+import SectionTitle from "../common/SectionTitle";
 
 const bulletListStyle = {
   listStyleType: "disc",
@@ -16,18 +16,6 @@ const bulletItemStyle = {
   lineHeight: 1.6,
   marginBottom: "6px",
 };
-const linkStyle = { textDecoration: "underline", marginRight: "16px" };
-
-function SectionTitle({ icon, width, height, children }) {
-  return (
-    <div className="mt-section-title-wrap mb-20">
-      <h4 className="section-title">
-        <Image width={width} height={height} src={icon} alt="" />
-        {children}
-      </h4>
-    </div>
-  );
-}
 
 function Bullets({ points }) {
   return (
@@ -60,11 +48,7 @@ export default function ResumeTwo() {
             {/* Experience */}
             <div className="row">
               <div className="col-12">
-                <SectionTitle
-                  icon="/assets/img/icon/exper-icon-2.png"
-                  width={30}
-                  height={27}
-                >
+                <SectionTitle icon="fa-light fa-briefcase">
                   Experience
                 </SectionTitle>
                 <div className="mt-card-wrap mb-50">
@@ -89,11 +73,7 @@ export default function ResumeTwo() {
             {/* Projects */}
             <div className="row">
               <div className="col-12">
-                <SectionTitle
-                  icon="/assets/img/icon/exper-icon-2.png"
-                  width={30}
-                  height={27}
-                >
+                <SectionTitle icon="fa-light fa-laptop-code">
                   Projects
                 </SectionTitle>
               </div>
@@ -105,25 +85,14 @@ export default function ResumeTwo() {
                   >
                     <span className="card-subtitle">{elm.stack}</span>
                     <h6 className="card-title">{elm.title}</h6>
-                    <p className="card-text" style={{ marginTop: "8px" }}>
-                      <a
-                        href={elm.github}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        style={linkStyle}
-                      >
+                    <div className="pf-project-links" style={{ marginTop: "10px" }}>
+                      <a href={elm.github} target="_blank" rel="noopener noreferrer">
                         <i className="fa-brands fa-github"></i> GitHub
                       </a>
-                      <a
-                        href={elm.demo}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        style={linkStyle}
-                      >
-                        <i className="fa-regular fa-arrow-up-right-from-square"></i>{" "}
-                        Live Demo
+                      <a href={elm.demo} target="_blank" rel="noopener noreferrer">
+                        <i className="fa-regular fa-arrow-up-right-from-square"></i> Live Demo
                       </a>
-                    </p>
+                    </div>
                     <Bullets points={elm.points} />
                   </div>
                 </div>
@@ -133,11 +102,7 @@ export default function ResumeTwo() {
             {/* Education + Skills */}
             <div className="row">
               <div className="col-xl-6 col-lg-6 col-md-12">
-                <SectionTitle
-                  icon="/assets/img/icon/edu-icon-2.png"
-                  width={38}
-                  height={23}
-                >
+                <SectionTitle icon="fa-light fa-graduation-cap">
                   Education
                 </SectionTitle>
                 <div className="mt-card-wrap mb-50">
@@ -159,9 +124,9 @@ export default function ResumeTwo() {
               </div>
 
               <div className="col-xl-6 col-lg-6 col-md-12">
-                <div className="mt-section-title-wrap mb-20">
-                  <h4 className="section-title">Technical Skills</h4>
-                </div>
+                <SectionTitle icon="fa-light fa-microchip">
+                  Technical Skills
+                </SectionTitle>
                 <div className="knowledeges-item-wrap mb-50">
                   {technicalSkills.map((group) => (
                     <div key={group.category} style={{ marginBottom: "10px" }}>

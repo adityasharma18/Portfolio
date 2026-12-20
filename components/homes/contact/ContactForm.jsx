@@ -7,6 +7,20 @@ import "react-toastify/dist/ReactToastify.css";
 const SERVICE_ID = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID;
 const TEMPLATE_ID = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID;
 const PUBLIC_KEY = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY;
+const FALLBACK_EMAIL = "aditya.18@outlook.in";
+
+// Without EmailJS keys, open the visitor's email app with the message filled in.
+function openMailClient(formEl) {
+  const data = new FormData(formEl);
+  const name = data.get("name") || "";
+  const email = data.get("email") || "";
+  const message = data.get("message") || "";
+  const subject = `Portfolio contact from ${name}`;
+  const body = `${message}\n\n— ${name} (${email})`;
+  window.location.href = `mailto:${FALLBACK_EMAIL}?subject=${encodeURIComponent(
+    subject
+  )}&body=${encodeURIComponent(body)}`;
+}
 
 export default function ContactForm() {
   const form = useRef();
@@ -23,10 +37,8 @@ export default function ContactForm() {
     e.preventDefault();
 
     if (!SERVICE_ID || !TEMPLATE_ID || !PUBLIC_KEY) {
-      console.error(
-        "EmailJS is not configured. Set NEXT_PUBLIC_EMAILJS_SERVICE_ID, NEXT_PUBLIC_EMAILJS_TEMPLATE_ID and NEXT_PUBLIC_EMAILJS_PUBLIC_KEY in .env.local"
-      );
-      toast.error("Contact form is not configured yet.");
+      openMailClient(form.current);
+      toast.info("Opening your email app to send the message.");
       return;
     }
 
