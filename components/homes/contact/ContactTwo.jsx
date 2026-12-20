@@ -1,8 +1,6 @@
 import Image from "next/image";
 import { contactItems } from "@/data/contact";
 import ContactForm from "./ContactForm";
-import CopyCard from "./CopyCard";
-
 export default function ContactTwo() {
   return (
     <div className="mt-page-area z-index-3">
@@ -39,11 +37,7 @@ export default function ContactTwo() {
                       );
                       return (
                         <div key={elm.id} className="col-xl-12 col-lg-4 col-md-6">
-                          {elm.copy ? (
-                            <CopyCard text={elm.copy} label={elm.title}>
-                              {card}
-                            </CopyCard>
-                          ) : elm.href ? (
+                          {elm.href ? (
                             <a href={elm.href} className="pf-contact-link">
                               {card}
                             </a>
