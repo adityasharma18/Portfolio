@@ -26,7 +26,7 @@ export const education = [
   {
     id: 4,
     bgClass: "bg-catkrill",
-    session: "2017 – 2018",
+    session: "Apr 2017 – Jun 2018",
     cardTitle: "High School (Class X)",
     cardSubtitleSecondary: "Kendriya Vidyalaya, Mahoba",
     location: "Mahoba, Uttar Pradesh, India",
