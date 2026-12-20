@@ -24,7 +24,7 @@ I'm an AI/ML Engineer building computer vision solutions for defence drone syste
 | Project | Stack | Links |
 | --- | --- | --- |
 | **StockMind**: AI-powered inventory management with ARIMA demand forecasting | React, FastAPI, PostgreSQL, statsmodels, JWT | [GitHub](https://github.com/adityasharma18/AI-Invenventory-Management-System) · [Live Demo](https://frontend-lac-ten-4hwsmurefq.vercel.app) |
-| **Concrete Crack Detection**: CNN that classifies concrete surface images as crack / no crack, with image upload and live camera capture | TensorFlow (Keras), FastAPI, Docker | [GitHub](https://github.com/adityasharma18/Concrete-Crack-Detection) · [Live Demo](https://concrete-crack-detection.onrender.com/) |
+| **Concrete Crack Detection**: CNN that classifies concrete surface images as crack / no crack (99.2% test accuracy), with image upload and live camera capture | TensorFlow (Keras), TensorFlow Lite, FastAPI | [GitHub](https://github.com/adityasharma18/Concrete-Crack-Detection) · [Live Demo](https://concrete-crack-detection.onrender.com/) |
 | **Restaurant Rating Predictor**: predicts Zomato restaurant ratings (test RMSE 1.43) | Flask, scikit-learn, Pandas | [GitHub](https://github.com/adityasharma18/Restraunt_Rating_Predictor) · [Live Demo](https://restraunt-rating-predictor.onrender.com/) |
 
 ---

@@ -46,13 +46,13 @@ export const Projects = [
     id: 3,
     bgClass: "bg-prink",
     title: "Concrete Crack Detection",
-    stack: "TensorFlow (Keras), CNN, FastAPI, HTML/JS, Docker, Render",
+    stack: "TensorFlow (Keras), CNN, TensorFlow Lite, FastAPI, HTML/JS, Render",
     github: "https://github.com/adityasharma18/Concrete-Crack-Detection",
     demo: "https://concrete-crack-detection.onrender.com/",
     points: [
-      "Trained a convolutional neural network in TensorFlow/Keras to classify concrete surface images as crack or no crack, using 150×150 inputs and an 80/20 train-validation split.",
-      "Built a web app that predicts from an uploaded image or a live camera capture and shows the result with a confidence score.",
-      "Packaged the app for deployment with Docker and a Render configuration, loading the trained model at startup.",
+      "Trained a CNN in TensorFlow/Keras on 40,000 concrete surface images (24k train / 8k validation / 8k test), reaching 99.2% test accuracy and catching 99.6% of cracks.",
+      "Built and deployed a FastAPI web app that predicts from an uploaded image or a live camera capture, showing the verdict, crack probability, history and a PDF report.",
+      "Converted the model to TensorFlow Lite (9.7 MB, no accuracy loss) and served it with LiteRT, cutting server memory from 778 MB to 143 MB so it runs on Render's free tier.",
     ],
   },
   {
