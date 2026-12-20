@@ -33,10 +33,10 @@ export const contactData = [
     id: 4,
     color: "#C17CEB",
     fontSize: "22px",
-    iconClass: "fa-light fa-briefcase",
+    iconClass: "fa-light fa-building",
     text: {
-      label: "Current Role",
-      value: "AI/ML Engineer @ Prakhar Software",
+      label: "Current Employer",
+      value: "Prakhar Software Solutions Limited",
     },
   },
 ];
