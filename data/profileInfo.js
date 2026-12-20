@@ -6,7 +6,7 @@ export const profileInfo = {
   stats: [
     { value: "8+", label: "Months in industry" },
     { value: "3", label: "AI/ML projects" },
-    { value: "2", label: "Live deployed apps" },
+    { value: "3", label: "Live deployed apps" },
     { value: "25+", label: "Technologies" },
   ],
   resumeHref: "/assets/resume/Aditya_Sharma_Resume.pdf",

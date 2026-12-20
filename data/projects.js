@@ -48,6 +48,7 @@ export const Projects = [
     title: "Concrete Crack Detection",
     stack: "TensorFlow (Keras), CNN, FastAPI, HTML/JS, Docker, Render",
     github: "https://github.com/adityasharma18/Concrete-Crack-Detection",
+    demo: "https://concrete-crack-detection.onrender.com/",
     points: [
       "Trained a convolutional neural network in TensorFlow/Keras to classify concrete surface images as crack or no crack, using 150×150 inputs and an 80/20 train-validation split.",
       "Built a web app that predicts from an uploaded image or a live camera capture and shows the result with a confidence score.",
