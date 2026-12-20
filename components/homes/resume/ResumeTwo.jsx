@@ -78,7 +78,7 @@ export default function ResumeTwo() {
                 </SectionTitle>
               </div>
               {Projects.map((elm) => (
-                <div key={elm.id} className="col-lg-6 mb-50">
+                <div key={elm.id} className="col-lg-6 mb-30">
                   <div
                     className={`mt-card-item ${elm.bgClass}`}
                     style={{ height: "100%" }}
@@ -89,9 +89,11 @@ export default function ResumeTwo() {
                       <a href={elm.github} target="_blank" rel="noopener noreferrer">
                         <i className="fa-brands fa-github"></i> GitHub
                       </a>
-                      <a href={elm.demo} target="_blank" rel="noopener noreferrer">
-                        <i className="fa-regular fa-arrow-up-right-from-square"></i> Live Demo
-                      </a>
+                      {elm.demo && (
+                        <a href={elm.demo} target="_blank" rel="noopener noreferrer">
+                          <i className="fa-regular fa-arrow-up-right-from-square"></i> Live Demo
+                        </a>
+                      )}
                     </div>
                     <Bullets points={elm.points} />
                   </div>

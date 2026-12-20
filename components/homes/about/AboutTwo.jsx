@@ -5,6 +5,7 @@ import { bioData } from "@/data/bioData";
 import { profileInfo } from "@/data/profileInfo";
 import Image from "next/image";
 import WhatIDo from "../services/WhatIDo";
+import FeaturedProjects from "../projects/FeaturedProjects";
 import React, { useEffect, useState } from "react";
 
 export default function AboutTwo() {
@@ -77,6 +78,7 @@ export default function AboutTwo() {
       </div>
 
       <WhatIDo />
+      <FeaturedProjects />
 
       {/* ===== Temporarily removed Clients section =====
       <div className="client-2-wrap bg-light-white-2 pt-40 pb-65">

@@ -15,7 +15,7 @@ export default function FeaturedProjects() {
       </div>
       <div className="row g-4">
         {Projects.map((project) => (
-          <div key={project.id} className="col-lg-6">
+          <div key={project.id} className="col-xl-4 col-md-6">
             <div className={`mt-card-item pf-project-card ${project.bgClass}`}>
               <span className="card-subtitle">{project.stack}</span>
               <h6 className="card-title">{project.title}</h6>
@@ -24,9 +24,11 @@ export default function FeaturedProjects() {
                 <a href={project.github} target="_blank" rel="noopener noreferrer">
                   <i className="fa-brands fa-github"></i> GitHub
                 </a>
-                <a href={project.demo} target="_blank" rel="noopener noreferrer">
-                  <i className="fa-regular fa-arrow-up-right-from-square"></i> Live Demo
-                </a>
+                {project.demo && (
+                  <a href={project.demo} target="_blank" rel="noopener noreferrer">
+                    <i className="fa-regular fa-arrow-up-right-from-square"></i> Live Demo
+                  </a>
+                )}
               </div>
             </div>
           </div>

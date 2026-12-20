@@ -23,4 +23,12 @@ export const education = [
     cardSubtitleSecondary: "Kendriya Vidyalaya, Mahoba",
     location: "Mahoba, Uttar Pradesh, India",
   },
+  {
+    id: 4,
+    bgClass: "bg-catkrill",
+    session: "2018",
+    cardTitle: "High School (Class X)",
+    cardSubtitleSecondary: "Kendriya Vidyalaya, Mahoba",
+    location: "Mahoba, Uttar Pradesh, India",
+  },
 ];

@@ -43,8 +43,20 @@ export const Projects = [
     ],
   },
   {
-    id: 2,
+    id: 3,
     bgClass: "bg-prink",
+    title: "Concrete Crack Detection",
+    stack: "TensorFlow (Keras), CNN, FastAPI, HTML/JS, Docker, Render",
+    github: "https://github.com/adityasharma18/Concrete-Crack-Detection",
+    points: [
+      "Trained a convolutional neural network in TensorFlow/Keras to classify concrete surface images as crack or no crack, using 150×150 inputs and an 80/20 train-validation split.",
+      "Built a web app that predicts from an uploaded image or a live camera capture and shows the result with a confidence score.",
+      "Packaged the app for deployment with Docker and a Render configuration, loading the trained model at startup.",
+    ],
+  },
+  {
+    id: 2,
+    bgClass: "bg-catkrill",
     title: "Restaurant Rating Predictor",
     stack: "Flask, scikit-learn, Pandas, HTML/CSS, Render",
     github: "https://github.com/adityasharma18/Restraunt_Rating_Predictor",

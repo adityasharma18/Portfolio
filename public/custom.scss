@@ -159,6 +159,11 @@ body .pf-hero-role {
   box-shadow: 0 6px 16px rgba(9, 65, 149, 0.25);
 }
 
+// Card subtitles (dates, tech stacks) can wrap; give them room
+body .mt-card-item .card-subtitle {
+  line-height: 1.45;
+}
+
 // Cards: gentle lift on hover
 body .mt-card-item {
   transition: transform 0.25s ease, box-shadow 0.25s ease;
