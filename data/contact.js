@@ -10,14 +10,14 @@ export const contactItems = [
     id: 2,
     iconSrc: "/assets/img/icon/email-icon.png",
     title: "email ",
-    content: ["aditya.ceo2001@gmail.com"],
+    content: ["aditya.18@outlook.in"],
     bgColor: "bg-catkrill",
   },
   {
     id: 3,
     iconSrc: "/assets/img/icon/map-icon.png",
     title: "address ",
-    content: ["Ghaziabad, Uttar Pradesh, India"],
+    content: ["Delhi NCR, India"],
     bgColor: "bg-prink",
   },
 ];

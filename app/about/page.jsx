@@ -6,7 +6,7 @@ import HeaderTwo from "@/components/homes/headers/HeaderTwo";
 export const metadata = {
   title: "About || Aditya Sharma",
   description:
-    "Aspiring AI/ML Engineer | B.Tech Student at AKGEC | Passionate about data, models & real-world problem-solving.",
+    "AI/ML Engineer with industry experience in computer vision for defence drone systems | YOLO, OpenCV, FastAPI, PostgreSQL.",
 };
 
 export default function Page() {

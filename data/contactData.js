@@ -6,7 +6,7 @@ export const contactData = [
     iconClass: "fa-regular fa-mobile",
     text: {
       label: "Mobile",
-      value: "+91 9559267035", // <-- Tumhara number
+      value: "+91 9559267035",
     },
   },
   {
@@ -16,7 +16,7 @@ export const contactData = [
     iconClass: "fa-regular fa-envelope-open-text",
     text: {
       label: "Email",
-      value: "aditya.ceo2001@gmail.com", // <-- Tumhara email
+      value: "aditya.18@outlook.in",
     },
   },
   {
@@ -26,7 +26,7 @@ export const contactData = [
     iconClass: "fa-regular fa-location-dot",
     text: {
       label: "Location",
-      value: "Ghaziabad, Uttar Pradesh, India", // <-- Update location
+      value: "Delhi NCR, India",
     },
   },
   {

@@ -1,3 +1,20 @@
+export const technicalSkills = [
+  { category: "Programming", items: ["Python", "Java", "SQL", "JavaScript"] },
+  {
+    category: "Machine Learning",
+    items: ["Scikit-learn", "Regression", "Decision Trees", "Model Evaluation"],
+  },
+  { category: "Deep Learning & CV", items: ["YOLO", "TensorFlow", "OpenCV", "CNN"] },
+  { category: "Backend", items: ["FastAPI", "Flask", "REST APIs"] },
+  { category: "Frontend", items: ["React.js", "HTML", "CSS"] },
+  { category: "Databases", items: ["PostgreSQL", "MySQL", "SQLite"] },
+  { category: "Data Science", items: ["Pandas", "NumPy", "Matplotlib"] },
+  {
+    category: "Deployment & Tools",
+    items: ["Git", "GitHub", "Docker", "Render", "Vercel"],
+  },
+];
+
 export const skillData = [
   {
     id: 1,

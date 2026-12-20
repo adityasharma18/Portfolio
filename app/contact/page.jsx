@@ -3,9 +3,9 @@ import HeaderTwo from "@/components/homes/headers/HeaderTwo";
 import React from "react";
 
 export const metadata = {
-  title: "Contact || Aditya Sharma - AI/ML Student",
+  title: "Contact || Aditya Sharma - AI/ML Engineer",
   description:
-    "Aspiring AI/ML Engineer | B.Tech Student at AKGEC | Let's connect and build something awesome!",
+    "AI/ML Engineer | Computer Vision | Let's connect and build something awesome!",
 };
 
 export default function page() {

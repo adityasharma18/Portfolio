@@ -4,9 +4,14 @@ import emailjs from "@emailjs/browser";
 import { toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
+const SERVICE_ID = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID;
+const TEMPLATE_ID = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID;
+const PUBLIC_KEY = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY;
+
 export default function ContactForm() {
   const form = useRef();
   const [activeInputBoxes, setActiveInputBoxes] = useState([]);
+  const [sending, setSending] = useState(false);
 
   const handleClick = (field) => {
     setActiveInputBoxes((prev) =>
@@ -17,23 +22,33 @@ export default function ContactForm() {
   const sendEmail = (e) => {
     e.preventDefault();
 
+    if (!SERVICE_ID || !TEMPLATE_ID || !PUBLIC_KEY) {
+      console.error(
+        "EmailJS is not configured. Set NEXT_PUBLIC_EMAILJS_SERVICE_ID, NEXT_PUBLIC_EMAILJS_TEMPLATE_ID and NEXT_PUBLIC_EMAILJS_PUBLIC_KEY in .env.local"
+      );
+      toast.error("Contact form is not configured yet.");
+      return;
+    }
+
+    setSending(true);
     emailjs
-      .sendForm(
-        "service_p7tsbbk",      // ✅ Service ID
-        "template_fpogljd",     // ✅ Template ID
-        form.current,
-        "VTtYlYKFXy5yxDC3J"     // ✅ Public Key
-      )
+      .sendForm(SERVICE_ID, TEMPLATE_ID, form.current, {
+        publicKey: PUBLIC_KEY,
+      })
       .then(
         () => {
           toast.success("Message sent successfully!");
-          document.getElementById("myForm").reset();
+          form.current.reset();
           setActiveInputBoxes([]);
         },
-        () => {
-          toast.error("Oops! Something went wrong.");
+        (error) => {
+          console.error("EmailJS error:", error);
+          toast.error(
+            `Oops! Something went wrong${error?.text ? `: ${error.text}` : "."}`
+          );
         }
-      );
+      )
+      .finally(() => setSending(false));
   };
 
   return (
@@ -113,17 +128,19 @@ export default function ContactForm() {
       <div style={{ textAlign: "center" }}>
         <button
           type="submit"
+          disabled={sending}
           style={{
             backgroundColor: "#00bfff",
             color: "#fff",
             padding: "12px 30px",
             border: "none",
             borderRadius: "4px",
-            cursor: "pointer",
+            cursor: sending ? "not-allowed" : "pointer",
+            opacity: sending ? 0.7 : 1,
             fontWeight: "bold",
           }}
         >
-          Send
+          {sending ? "Sending..." : "Send"}
         </button>
       </div>
     </form>

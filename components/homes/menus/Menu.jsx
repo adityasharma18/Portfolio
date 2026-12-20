@@ -21,9 +21,8 @@ export default function Menu({ setMenuOpen, data }) {
       <nav className="mean-nav">
         <ul>
           {data.map((elm, i) => (
-            <Link href={elm.href}>
+            <Link key={i} href={elm.href}>
               <li
-                key={i}
                 className={` ${i + 1 == data.length && "mean-last"} ${
                   pathname == elm.href && "active"
                 }  `}

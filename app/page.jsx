@@ -2,9 +2,9 @@ import "../public/assets/css/style.css";
 import Home2 from "./home/page";
 
 export const metadata = {
-  title: "Preview || Aditya Sharma - Portfolio",
+  title: "Aditya Sharma - AI/ML Engineer",
   description:
-    "Creative Web & Mobile App Developer | Building Beautiful & User-Friendly Experiences | Let's discuss your project",
+    "AI/ML Engineer building computer vision solutions for defence drone systems | YOLO, OpenCV, Python, FastAPI | Let's connect.",
 };
 export default function page() {
   return (

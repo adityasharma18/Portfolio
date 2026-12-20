@@ -5,9 +5,9 @@ import ResumeTwo from "@/components/homes/resume/ResumeTwo";
 import React from "react";
 
 export const metadata = {
-  title: "Resume || Aditya Sharma - AI/ML Student",
+  title: "Resume || Aditya Sharma - AI/ML Engineer",
   description:
-    "Explore Aditya Sharma's resume – an aspiring AI/ML engineer from AKGEC passionate about solving real-world problems using data and intelligent systems.",
+    "Aditya Sharma's resume: AI/ML Engineer with experience in YOLO-based object detection, dataset engineering and full-stack AI applications.",
 };
 
 export default function Page() {
