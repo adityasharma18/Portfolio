@@ -11,9 +11,9 @@ export const profileInfo = {
   resumeHref: "/assets/resume/Aditya_Sharma_Resume.pdf",
   // 800x1000 smiling portrait used on the home page
   imagePortrait: "/assets/img/personal-info/aditya-portrait-smile.jpg",
-  // 740x740 square (serious) used on About and elsewhere.
-  // Smiling square also available: /assets/img/personal-info/aditya-square-smile.jpg
-  imageSrcOne: "/assets/img/personal-info/aditya-square.jpg",
-  imageSrcTwo: "/assets/img/personal-info/aditya-square.jpg",
-  imageSrcThree: "/assets/img/personal-info/aditya-square.jpg",
+  // 740x740 smiling square used on About and elsewhere (same photo as home).
+  // Serious version also available: /assets/img/personal-info/aditya-square.jpg
+  imageSrcOne: "/assets/img/personal-info/aditya-square-smile.jpg",
+  imageSrcTwo: "/assets/img/personal-info/aditya-square-smile.jpg",
+  imageSrcThree: "/assets/img/personal-info/aditya-square-smile.jpg",
 };
