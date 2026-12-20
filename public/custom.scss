@@ -248,31 +248,24 @@ body .mt-card-item {
   }
 }
 .pf-stats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 14px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  max-width: 620px;
   margin-bottom: 30px;
   @media (max-width: 991px) {
-    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  @media (max-width: 575px) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 .pf-stat {
-  min-width: 140px;
-  padding: 14px 18px;
+  padding: 14px 16px;
   border-radius: 16px;
   background: var(--light-white);
   border: 1px solid rgba(9, 65, 149, 0.08);
-  @media (max-width: 575px) {
-    flex: 1 1 0;
-    min-width: 0;
-    padding: 12px 8px;
-    .pf-stat-value {
-      font-size: 20px;
-    }
-    .pf-stat-label {
-      font-size: 11px;
-    }
-  }
 }
 .pf-stat-value {
   display: block;
@@ -284,6 +277,8 @@ body .mt-card-item {
 .pf-stat-label {
   display: block;
   font-size: 13px;
+  line-height: 1.35;
+  margin-top: 4px;
   color: var(--body-text);
 }
 .pf-hero-actions {
