@@ -13,10 +13,12 @@ export default function HomeHero() {
           <div className="col-lg-5 col-md-12">
             <div className="pf-hero-photo">
               <Image
-                width={420}
-                height={420}
+                width={800}
+                height={1000}
+                quality={90}
                 priority
-                src={profileInfo.imageSrcTwo}
+                sizes="(max-width: 991px) 300px, 400px"
+                src={profileInfo.imagePortrait}
                 alt={profileInfo.name}
               />
             </div>

@@ -9,7 +9,11 @@ export const profileInfo = {
     { value: "YOLO", label: "Object detection focus" },
   ],
   resumeHref: "/assets/resume/Aditya_Sharma_Resume.pdf",
-  imageSrcOne: "/assets/img/personal-info/mtProfile1.jpg",
-  imageSrcTwo: "/assets/img/personal-info/mtProfile1.jpg",
-  imageSrcThree: "/assets/img/personal-info/mtProfile1.jpg",
+  // 800x1000 smiling portrait used on the home page
+  imagePortrait: "/assets/img/personal-info/aditya-portrait-smile.jpg",
+  // 740x740 square (serious) used on About and elsewhere.
+  // Smiling square also available: /assets/img/personal-info/aditya-square-smile.jpg
+  imageSrcOne: "/assets/img/personal-info/aditya-square.jpg",
+  imageSrcTwo: "/assets/img/personal-info/aditya-square.jpg",
+  imageSrcThree: "/assets/img/personal-info/aditya-square.jpg",
 };

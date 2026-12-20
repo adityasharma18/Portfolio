@@ -31,10 +31,12 @@ export default function AboutTwo() {
           <div className="col-lg-4 col-md-8">
             <div className="mt-personal-info-img">
               <Image
-                width={240}
-                height={240}
+                width={740}
+                height={740}
+                quality={90}
+                sizes="(max-width: 991px) 300px, 360px"
                 src={profileInfo.imageSrcThree}
-                alt="profile"
+                alt={profileInfo.name}
               />
             </div>
           </div>
