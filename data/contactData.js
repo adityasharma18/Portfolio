@@ -18,6 +18,7 @@ export const contactData = [
       label: "Email",
       value: "aditya.18@outlook.in",
     },
+    href: "mailto:aditya.18@outlook.in",
   },
   {
     id: 3,

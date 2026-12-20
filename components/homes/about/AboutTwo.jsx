@@ -59,11 +59,25 @@ export default function AboutTwo() {
                           }}
                           className="icon"
                         >
-                          <i className={elm.iconClass}></i>
+                          {elm.href ? (
+                            <a href={elm.href} aria-label={elm.text.label} style={{ color: "inherit" }}>
+                              <i className={elm.iconClass}></i>
+                            </a>
+                          ) : (
+                            <i className={elm.iconClass}></i>
+                          )}
                         </div>
                         <div className="text">
                           <span>{elm.text.label}</span>
-                          <p>{elm.text.value}</p>
+                          {elm.href ? (
+                            <p>
+                              <a href={elm.href} style={{ color: "inherit" }}>
+                                {elm.text.value}
+                              </a>
+                            </p>
+                          ) : (
+                            <p>{elm.text.value}</p>
+                          )}
                         </div>
                       </div>
                     </div>

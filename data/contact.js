@@ -4,7 +4,7 @@ export const contactItems = [
     iconSrc: "/assets/img/icon/phone-call.png",
     title: "Phone",
     content: ["+91 9559267035"],
-    href: "tel:+919559267035",
+    copy: "+91 9559267035",
     bgColor: "bg-prink",
   },
   {
